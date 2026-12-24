@@ -1,0 +1,19 @@
+.login {
+  max-width: 24rem;
+  margin: 2rem auto;
+  animation: drop-in 0.4s ease;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+}

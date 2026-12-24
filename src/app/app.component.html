@@ -1,0 +1,15 @@
+<mat-toolbar class="toolbar">
+  <span class="brand">Abarrotes</span>
+
+  <nav *ngIf="session$ | async as session">
+    <a mat-button routerLink="/inventario" routerLinkActive="active">Inventario</a>
+    <a mat-button routerLink="/registro" routerLinkActive="active">Registro</a>
+    <button mat-icon-button type="button" aria-label="Cerrar sesión" (click)="logout()">
+      <mat-icon>logout</mat-icon>
+    </button>
+  </nav>
+</mat-toolbar>
+
+<main>
+  <router-outlet></router-outlet>
+</main>

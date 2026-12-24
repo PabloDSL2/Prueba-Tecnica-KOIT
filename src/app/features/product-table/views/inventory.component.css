@@ -1,0 +1,80 @@
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  margin: 0;
+}
+
+.loader {
+  margin: 3rem auto;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.summary mat-card {
+  transition: transform 0.2s ease;
+}
+
+/* Efecto al pasar el ratón */
+.summary mat-card:hover {
+  transform: translateY(-4px);
+}
+
+.summary span,
+.summary strong {
+  display: block;
+}
+
+.summary strong {
+  font-size: 1.6rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  animation: fade-in 2s ease;
+}
+
+table {
+  width: 100%;
+}
+
+.badge {
+  display: inline-block;
+  min-width: 2.5rem;
+  padding: 0.2rem 0.6rem;
+  text-align: center;
+  border-radius: 999px;
+}
+
+.disponible {
+  color: #14532d;
+  background: #dcfce7;
+}
+
+.bajo {
+  color: #713f12;
+  background: #fef9c3;
+}
+
+.agotado {
+  color: #7f1d1d;
+  background: #fee2e2;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}

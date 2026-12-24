@@ -1,0 +1,27 @@
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.active {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+@media (max-width: 420px) {
+  .brand {
+    display: none;
+  }
+}

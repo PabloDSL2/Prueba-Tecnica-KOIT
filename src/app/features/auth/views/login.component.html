@@ -1,0 +1,43 @@
+<mat-card class="login">
+  <mat-card-header>
+    <mat-card-title>Iniciar sesión</mat-card-title>
+    <mat-card-subtitle>Demo: admin / admin123</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <form [formGroup]="controller.form" (ngSubmit)="controller.submit()">
+      <mat-form-field>
+        <mat-label>Usuario</mat-label>
+        <input matInput formControlName="username" autocomplete="username" />
+        <mat-error>Escribe tu usuario.</mat-error>
+      </mat-form-field>
+
+      <mat-form-field>
+        <mat-label>Contraseña</mat-label>
+        <input
+          matInput
+          formControlName="password"
+          autocomplete="current-password"
+          [type]="showPassword ? 'text' : 'password'"
+        />
+        <button
+          mat-icon-button
+          matSuffix
+          type="button"
+          aria-label="Mostrar u ocultar contraseña"
+          (click)="showPassword = !showPassword"
+        >
+          <mat-icon>{{ showPassword ? 'visibility_off' : 'visibility' }}</mat-icon>
+        </button>
+        <mat-error>Escribe tu contraseña.</mat-error>
+      </mat-form-field>
+
+      <p class="error" *ngIf="controller.error" role="alert">{{ controller.error }}</p>
+
+      <button mat-flat-button type="submit" [disabled]="controller.loading">
+        <mat-spinner *ngIf="controller.loading; else label" diameter="20"></mat-spinner>
+        <ng-template #label>Entrar</ng-template>
+      </button>
+    </form>
+  </mat-card-content>
+</mat-card>
